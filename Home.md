@@ -1,4 +1,4 @@
-# Intro
+# ① Intro
 
 **Welcome to the LYN AI Housing Investment App Wiki!**
 
