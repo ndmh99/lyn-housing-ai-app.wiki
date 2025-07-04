@@ -1,4 +1,4 @@
-# Table of Contents
+# ② Table of Contents
 
 - [Project Overview](#project-overview)
 - [Roadmap](#roadmap)
@@ -13,7 +13,7 @@
 
 ---
 
-# Project Overview
+# ③ Project Overview
 
 LYN AI Housing Investment is a web platform that uses artificial intelligence to help users:
 - Search for properties with high appreciation potential
@@ -28,7 +28,7 @@ LYN AI Housing Investment is a web platform that uses artificial intelligence to
 
 ---
 
-# Roadmap
+# ④ Roadmap
 
 | Milestone         | Status      | Description                                      |
 |-------------------|------------|--------------------------------------------------|
@@ -42,7 +42,7 @@ LYN AI Housing Investment is a web platform that uses artificial intelligence to
 
 ---
 
-# Current Status
+# ⑤ Current Status
 
 - **Frontend:** All main pages implemented, navigation and footer logic handled via modern CSS (`:has()`), mock admin login for testing.
 - **Backend:** Django REST API for property listings, ready for further expansion.
@@ -50,7 +50,7 @@ LYN AI Housing Investment is a web platform that uses artificial intelligence to
 
 ---
 
-# Project Structure
+# ⑥ Project Structure
 
 ```
 lyn-housing-ai-app/
@@ -79,7 +79,7 @@ lyn-housing-ai-app/
 
 ---
 
-# Setup & Installation
+# ⑦ Setup & Installation
 
 ## Prerequisites
 
@@ -110,7 +110,7 @@ Visit [http://localhost:5173](http://localhost:5173) (or as shown in your termin
 
 ---
 
-# Frontend Guide
+# ⑧ Frontend Guide
 
 - **Routing:** Uses React Router v6. Navigation and footer visibility are handled via CSS using the `:has()` selector for a clean, declarative UI.
 - **Mock Login:** Use `admin`/`admin` to log in and access the dashboard for testing.
@@ -119,7 +119,7 @@ Visit [http://localhost:5173](http://localhost:5173) (or as shown in your termin
 
 ---
 
-# Backend Guide
+# ⑨ Backend Guide
 
 - **Django REST Framework** provides API endpoints for property listings.
 - **Key files:**
